@@ -1,3 +1,3 @@
-# Ω OmegaSoftware
+# OmegaSoftware
 
-Portal dos projetos OmegaSub, OmegaCollection e PS2 Store.
+Portal dos projetos OmegaSub, OmegaCollection e OmegaPs2Store.
