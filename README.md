@@ -1,3 +1,3 @@
 # OmegaSoftwareBr
 
-Portal dos projetos OmegaSub, OmegaCollection e OmegaPs2Store.
+Portal dos projetos OmegaSub, OmegaCollection, OmegaPs2Store e OmegaPassword.
